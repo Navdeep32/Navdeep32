@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Navdeep Kaur 👋
 
-<!--
-**Navdeep32/Navdeep32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst passionate about solving business problems using data.
 
-Here are some ideas to get you started:
+## Skills
+- SQL (MySQL)
+- Python (Pandas, Matplotlib)
+- Excel
+- Power BI
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Data Cleaning using SQL
+- Business Analytics Portfolio Projects
+- Power BI Dashboards
+
+## Interests
+- Data Analytics
+- Business Intelligence
+- Data Visualization
+
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/navdeep-kaur-kore
+Email: navdeepkaur.data@gmail.com
